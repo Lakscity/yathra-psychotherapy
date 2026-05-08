@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage: #4a6650;
+  --color-cream: #f7f2ea;
+  --color-terracotta: #c97b5a;
+  --color-charcoal: #2d2a26;
+  --color-taupe: #a89b8c;
+
+  --color-ink: #1f2e25;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, "Times New Roman", serif;
+
+  --radius-card: 1rem;
+  --radius-pill: 9999px;
+}
+
+html {
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv11";
+}
+
+::selection {
+  background-color: color-mix(in oklab, var(--color-terracotta) 35%, transparent);
+}
