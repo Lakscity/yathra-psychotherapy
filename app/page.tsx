@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { SITE } from "@/lib/seo";
+import { WebSiteSchema } from "@/components/seo/website-schema";
 
 export default function Home() {
   return (
     <>
+      <WebSiteSchema />
       <Hero />
       <WhatYathraMeans />
       <FinalCta />
