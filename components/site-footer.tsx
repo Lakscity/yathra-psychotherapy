@@ -1,3 +1,4 @@
+import { PsychologyTodayBadge } from "@/components/psychology-today-badge";
 import { TreeMark } from "@/components/tree-mark";
 import { SITE } from "@/lib/seo";
 
@@ -8,9 +9,12 @@ export function SiteFooter() {
     <footer className="border-t border-taupe/30 mt-24">
       <div className="mx-auto flex max-w-6xl flex-col gap-8 px-6 py-12 md:flex-row md:items-start md:justify-between">
         <div className="flex max-w-md flex-col gap-3">
-          <div className="flex items-center gap-2">
-            <TreeMark className="h-6 w-6 text-sage" />
-            <span className="font-serif text-lg">Yathra Psychotherapy</span>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
+            <div className="flex items-center gap-2">
+              <TreeMark className="h-6 w-6 text-sage" />
+              <span className="font-serif text-lg">Yathra Psychotherapy</span>
+            </div>
+            <PsychologyTodayBadge className="shrink-0" />
           </div>
           <p className="text-sm text-charcoal/70">
             Virtual psychotherapy across Ontario. Culturally responsive,
